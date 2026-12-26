@@ -32,7 +32,7 @@
 	},
 	"homepage": "https://github.com/jonkemp/sort-by-util#readme",
 	"devDependencies": {
-		"@rollup/plugin-commonjs": "^28.0.2",
+		"@rollup/plugin-commonjs": "^29.1.2",
 		"@rollup/plugin-node-resolve": "^16.0.0",
 		"babel-eslint": "^10.1.0",
 		"eslint": "^9.19.0",
